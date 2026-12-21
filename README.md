@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,25:1a3a5c,50:4a90d9,75:7ec8e3,100:48c9b0&height=250&section=header&text=Murillo%20Sezerino&fontSize=50&fontAlignY=30&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=55&descColor=f0f0ff&animation=fadeIn&stroke=48c9b0&strokeWidth=3&font=Raleway&fontWeight=900)](https://github.com/murillosezerino)
+[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,25:1a3a5c,50:4a90d9,75:7ec8e3,100:48c9b0&height=250&section=header&text=Murillo%20Sezerino&fontSize=50&fontAlignY=30&fontColor=ffffff&desc=Full%20Stack%20Software%20Engineer&descSize=18&descAlignY=55&descColor=f0f0ff&animation=fadeIn&stroke=48c9b0&strokeWidth=3&font=Raleway&fontWeight=900)](https://github.com/murillosezerino)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
@@ -24,7 +24,7 @@
 
 # 👋 Hi, I'm Murillo Sezerino
 
-**Software Engineer · Full Stack | Python · Django · GraphQL · Celery · TypeScript · React · SQL · PostgreSQL · MySQL · Docker · CI/CD**
+**Full Stack Software Engineer | Python · Django · GraphQL · React · TypeScript · PostgreSQL**
 
 Full stack software engineer focused on Python/Django and React/TypeScript. I work on billing, payment integrations, background processing, database performance and GraphQL APIs.
 
@@ -32,11 +32,11 @@ Before software I spent ten years in finance, credit and logistics (Loggi, Stone
 
 ```yaml
 name:        Murillo Sezerino
-role:        Software Engineer · Full Stack
+role:        Full Stack Software Engineer
 current:     Software Engineer @ Agristato (SaaS · billing, payments, customer portal)
 stack:       Python · Django · GraphQL · Celery · PostgreSQL · MySQL · React · TypeScript
 payments:    Stripe · Square · idempotency · reconciliation
-also:        Django REST Framework · FastAPI · Next.js · pytest · Vitest · Playwright · Docker · Sentry
+also:        NestJS · Next.js · Angular · Docker · Git · CI/CD
 background:  10 years in finance, credit and logistics (Loggi, Stone, PagBank)
 education:   BSc Computer Science (UNICSUL, in progress) · Executive MBA, Business Analytics (FGV)
 open_to:     Full-time · Software Engineer (full stack or backend)
@@ -64,7 +64,7 @@ languages:   Portuguese · English · Spanish
 ### ⚙️ Backend & APIs
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=django,graphql,fastapi&perline=3" height="48" alt="Backend: Django, GraphQL, FastAPI"/>
+  <img src="https://skillicons.dev/icons?i=django,graphql&perline=2" height="48" alt="Backend: Django, GraphQL"/>
 </p>
 
 ### 🎨 Frontend
@@ -82,32 +82,20 @@ languages:   Portuguese · English · Spanish
 ### 🚀 DevOps & Cloud
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,git,linux&perline=6" height="48" alt="DevOps: Docker, GitHub Actions, AWS, Vercel, Git, Linux"/>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,linux&perline=5" height="48" alt="DevOps: Docker, GitHub Actions, Vercel, Git, Linux"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### Full stack & web
-
 | Project | What it is | Stack |
 |---|---|---|
-| **Kanagawa BJJ** <br><sub>🔒 private · client work</sub> | Management system for a jiu-jitsu academy: admin, teacher and student portals, public enrollment, and monthly-fee checkout with PIX and recurring card payments through Asaas. | TypeScript · NestJS · Prisma · PostgreSQL · Next.js · Docker |
-| **[Lady Laura Atelier](https://www.ladylauraatelier.com.br)** <br><sub>🔒 private · live site</sub> | Website for an artisanal patisserie: parallax landing, catalogs for confectionery, flowers and events, masonry gallery and WhatsApp on every call to action. | Next.js · React · TypeScript · Tailwind CSS |
-| **[biancakato.com](https://biancakato.com)** <br><sub>🔒 private · live site</sub> | Website for a tattoo artist with a filtered gallery, lightbox, before-and-after slider and WhatsApp booking. | Next.js · React · TypeScript · Tailwind CSS |
-| **[Nautacor](https://nautacor.com.br)** <br><sub>🔒 private · live site</sub> | Landing page for a client brand. | Next.js · React · TypeScript |
-| **[ONG Mãos Solidárias](https://github.com/murillosezerino/ong-maos-solidarias)** | Accessible single-page app (WCAG 2.1 AA) in plain HTML, CSS and JavaScript, deployed through GitHub Actions. | JavaScript · HTML · CSS · GitHub Pages |
-
-### Data, APIs & AI
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[ETL Pipeline](https://github.com/murillosezerino/etl-pipeline)** | Multi-source ETL from raw data to partitioned Parquet on object storage, with a quality gate that blocks bad data and idempotent incremental loads by watermark. Each run handles 12k records seeded with 2% duplicates and 1% invalid coordinates; 23 tests. | Python · Pandas · Parquet · Cloudflare R2 · pytest · CI |
-| **[Credit Scoring](https://github.com/murillosezerino/credit-scoring)** | Default prediction with a stacking ensemble, SHAP explainability and serving through a REST API. AUC ~0.80 on 150k records; 22 tests. | Python · XGBoost · LightGBM · CatBoost · FastAPI |
-| **[Investment Research Agent](https://github.com/murillosezerino/investment-research-agent)** | RAG pipeline with three roles (Researcher, Analyst, Advisor), a vector store and an MCP server with 4 tools, delivered through a REST API; 40 tests. | Python · LangChain · ChromaDB · FastAPI · Docker |
-| **[Commerce Intelligence](https://github.com/murillosezerino/commerce-intelligence)** | RFM segmentation and churn prediction over 2,000 customers and 15,000 orders in PostgreSQL, with dbt staging and a dashboard. | Python · SQL · PostgreSQL · dbt · Plotly |
-| **[Credit Risk Analysis](https://github.com/murillosezerino/analise-risco-credito)** | Comparison of Random Forest, Gradient Boosting and Logistic Regression for credit risk, evaluated by AUC and ROC with cross-validation. | Python · scikit-learn · Pandas · Matplotlib |
+| **[Kanagawa BJJ](https://kanagawabjj.com.br)** | Management system for a jiu-jitsu academy, in production: enrollment, monthly payments by PIX and card, check-in and belt progression. | TypeScript · NestJS · Next.js · PostgreSQL |
+| **Marketplace Pulse** <br><sub>🔒 private · demo on request</sub> | Platform for selling on Mercado Livre, Shopee and Amazon: picks what to sell, shows how much each sale actually earns and tracks stock, prices and cash flow in one dashboard. | React · TypeScript · Go · ClickHouse |
+| **[Bianca Kato](https://biancakato.com)** | Website and lead system for a tattoo artist, in Portuguese and English: quote and mentoring requests saved to a database, ranked by budget, with automatic emails. | Next.js · TypeScript · PostgreSQL |
+| **[Nautacor](https://www.nautacor.com.br)** | Live website for an insurance broker that captures leads: visitors pick a policy, leave their contact and receive compared quotes. | Next.js · TypeScript · Supabase |
+| **[Lady Laura Atelier](https://www.ladylauraatelier.com.br)** | Patisserie website with a product catalog and a content panel the client edits on her own. | Next.js · TypeScript · Sanity |
 
 ---
 
