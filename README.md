@@ -24,31 +24,32 @@
 
 # 👋 Hi, I'm Murillo Sezerino
 
-**Software Engineer · Full Stack | Python · Django · TypeScript · React · GraphQL · SQL · PostgreSQL · REST APIs · Docker · CI/CD**
+**Software Engineer · Full Stack | Python · Django · GraphQL · Celery · TypeScript · React · SQL · PostgreSQL · MySQL · Docker · CI/CD**
 
-I build the parts of a product that handle money and data: payments, billing and reporting. Python, Django, GraphQL, SQL and React are my everyday tools.
+Full stack software engineer focused on Python/Django and React/TypeScript. I work on billing, payment integrations, background processing, database performance and GraphQL APIs.
 
 Before software I spent ten years in finance, credit and logistics (Loggi, Stone, PagBank), so I understand the business behind the code.
 
 ```yaml
 name:        Murillo Sezerino
 role:        Software Engineer · Full Stack
-current:     Software Engineer @ Agristato (SaaS · payments, billing, reporting)
-stack:       Python · Django · GraphQL · Celery · PostgreSQL · React · TypeScript
-also:        Django REST Framework · FastAPI · Next.js · pytest · Vitest · Docker · GitHub Actions
+current:     Software Engineer @ Agristato (SaaS · billing, payments, customer portal)
+stack:       Python · Django · GraphQL · Celery · PostgreSQL · MySQL · React · TypeScript
+payments:    Stripe · Square · idempotency · reconciliation
+also:        Django REST Framework · FastAPI · Next.js · pytest · Vitest · Playwright · Docker · Sentry
 background:  10 years in finance, credit and logistics (Loggi, Stone, PagBank)
 education:   BSc Computer Science (UNICSUL, in progress) · Executive MBA, Business Analytics (FGV)
-open_to:     Full-time · Remote · Hybrid · On-site (São Paulo area)
+open_to:     Full-time · Software Engineer (full stack or backend)
 location:    São José dos Campos, SP, Brazil 🇧🇷
 languages:   Portuguese · English · Spanish
 ```
 
 > **What I've shipped at work:**
-> - Stopped customers from being charged twice when the payment provider was slow to respond.
-> - Made dashboard queries that timed out after 30 seconds return in 0.03 seconds by tuning the database (PostgreSQL).
-> - Built the foundation of a new automatic billing feature: data structure, APIs (GraphQL) and rules for who can access each record.
-> - Fixed a security flaw that allowed unauthorized access to payment functions, then checked the rest of the system for the same problem.
-> - Every change ships with automated tests (pytest and Vitest), and new features roll out gradually to reduce risk for customers.
+> - Built an automatic billing feature from scratch, from how the data is stored to the screens customers use.
+> - Stopped customers from being charged twice and made sure amounts match to the cent across every payment method (Stripe and Square).
+> - Made dashboard reports that used to fail after 30 seconds load in a fraction of a second.
+> - Fixed issues that created duplicate records, froze long tasks or failed without warning, and corrected how payment files are matched against what was received.
+> - Closed a security gap in payment features, then checked the rest of the system for the same problem.
 
 ---
 
@@ -75,7 +76,7 @@ languages:   Portuguese · English · Spanish
 ### 🗄️ Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,redis&perline=2" height="48" alt="Databases: PostgreSQL, Redis"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=3" height="48" alt="Databases: PostgreSQL, MySQL, Redis"/>
 </p>
 
 ### 🚀 DevOps & Cloud
