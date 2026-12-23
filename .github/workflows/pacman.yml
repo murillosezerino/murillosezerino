@@ -2,7 +2,7 @@ name: Pac-Man contribution graph
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "37 9 * * *" # 1 vez por dia, 6h37 em Brasília
   workflow_dispatch:
   push:
     branches: [main]
