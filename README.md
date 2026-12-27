@@ -26,9 +26,7 @@
 
 **Full Stack Software Engineer | Python · Django · GraphQL · React · TypeScript · PostgreSQL**
 
-Full stack software engineer focused on Python/Django and React/TypeScript. I work on billing, payment integrations, background processing, database performance and GraphQL APIs.
-
-Before software I spent ten years in finance, credit and logistics (Loggi, Stone, PagBank), so I understand the business behind the code.
+Full stack software engineer with 4+ years building and running production systems, after nearly 10 years in finance, credit and logistics (Loggi, Stone, PagBank). I work on the parts of the product that move money and data: recurring billing, payment integrations, reconciliation, async processing and database performance. I take features from design to production: data modeling, REST and GraphQL APIs, React UI, automated tests, CI/CD and gradual rollout.
 
 ```yaml
 name:        Murillo Sezerino
@@ -36,7 +34,7 @@ role:        Full Stack Software Engineer
 current:     Software Engineer @ Agristato (SaaS · billing, payments, customer portal)
 stack:       Python · Django · GraphQL · Celery · PostgreSQL · MySQL · React · TypeScript
 payments:    Stripe · Square · idempotency · reconciliation
-also:        NestJS · Next.js · Angular · Docker · Git · CI/CD
+also:        Node.js · NestJS · Fastify · Next.js · Angular · Redis · Docker · Git · CI/CD
 background:  10 years in finance, credit and logistics (Loggi, Stone, PagBank)
 education:   BSc Computer Science (UNICSUL, in progress) · Executive MBA, Business Analytics (FGV)
 open_to:     Full-time · Software Engineer (full stack or backend)
@@ -45,11 +43,14 @@ languages:   Portuguese · English · Spanish
 ```
 
 > **What I've shipped at work:**
-> - Built an automatic billing feature from scratch, from how the data is stored to the screens customers use.
-> - Stopped customers from being charged twice and made sure amounts match to the cent across every payment method (Stripe and Square).
-> - Made dashboard reports that used to fail after 30 seconds load in a fraction of a second.
-> - Fixed issues that created duplicate records, froze long tasks or failed without warning, and corrected how payment files are matched against what was received.
-> - Closed a security gap in payment features, then checked the rest of the system for the same problem.
+> - **Planning:** turn business requirements into technical plans (scope, risks, data impact, test plan) and split large deliveries into small, shippable increments.
+> - **Architecture and data modeling:** built the foundation of an automatic billing module from scratch, with a relational PostgreSQL model, GraphQL APIs, record-level authorization and a React/TypeScript UI.
+> - **Payment integrations and reliability:** eliminated double charges with idempotency in API integrations (explicit timeouts, missing responses treated as unknown state, the same payment key on retry).
+> - **Financial integrity:** kept amounts identical to the cent across Stripe and Square and fixed reconciliation of payment files against funds received.
+> - **Performance:** cut dashboard queries from 30 s (timeout) to 0.03 s through SQL query analysis and PostgreSQL tuning.
+> - **Async processing:** made Celery queues reliable by fixing tasks that created duplicate records, hung on long runs or failed silently.
+> - **Quality:** ship every change with unit and integration tests (pytest, Vitest), through pull requests with code review and a CI pipeline.
+> - **Delivery and support:** roll out features gradually behind feature flags, monitor behavior in production and fix issues in the live system, evolving existing code incrementally.
 
 ---
 
@@ -92,7 +93,7 @@ languages:   Portuguese · English · Spanish
 | Project | What it is | Stack |
 |---|---|---|
 | **[Kanagawa BJJ](https://kanagawabjj.com.br)** | Management system for a jiu-jitsu academy, in production: enrollment, monthly payments by PIX and card, check-in and belt progression. | TypeScript · NestJS · Next.js · PostgreSQL |
-| **Marketplace Pulse** <br><sub>🔒 private · demo on request</sub> | Platform for selling on Mercado Livre, Shopee and Amazon: picks what to sell, shows how much each sale actually earns and tracks stock, prices and cash flow in one dashboard. | React · TypeScript · Go · ClickHouse |
+| **Radar de Nichos** <br><sub>🔒 private · MVP · demo on request</sub> | Marketplace analytics platform: a Go collector, Python data jobs with scheduling and Redis, a Node.js/TypeScript API with authentication and 48 automated tests, and a React dashboard. | Go · Python · TypeScript · PostgreSQL · React |
 | **[Bianca Kato](https://biancakato.com)** | Website and lead system for a tattoo artist, in Portuguese and English: quote and mentoring requests saved to a database, ranked by budget, with automatic emails. | Next.js · TypeScript · PostgreSQL |
 | **[Nautacor](https://www.nautacor.com.br)** | Live website for an insurance broker that captures leads: visitors pick a policy, leave their contact and receive compared quotes. | Next.js · TypeScript · Supabase |
 | **[Lady Laura Atelier](https://www.ladylauraatelier.com.br)** | Patisserie website with a product catalog and a content panel the client edits on her own. | Next.js · TypeScript · Sanity |
@@ -154,7 +155,7 @@ languages:   Portuguese · English · Spanish
 
 - **BSc, Computer Science** · Universidade Cruzeiro do Sul (2025 to 2029, in progress)
 - **Executive MBA, Business Analytics and Big Data** · Fundação Getulio Vargas (2020 to 2024)
-- **Financial Management** · ETEP Centro Universitário (2014 to 2016)
+- **Associate Degree, Financial Management** · ETEP Centro Universitário (2014 to 2016)
 - AWS Cloud Quest: Cloud Practitioner · AWS Educate: Introduction to Generative AI · Google Data Analytics (in progress)
 
 ---
