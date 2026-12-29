@@ -26,14 +26,14 @@
 
 **Full Stack Software Engineer | Python · Django · GraphQL · React · TypeScript · PostgreSQL**
 
-Full stack software engineer with 4+ years building and running production systems, after nearly 10 years in finance, credit and logistics (Loggi, Stone, PagBank). I work on the parts of the product that move money and data: recurring billing, payment integrations, reconciliation, async processing and database performance. I take features from design to production: data modeling, REST and GraphQL APIs, React UI, automated tests, CI/CD and gradual rollout.
+Full stack software engineer with 5 years building and running production systems, after nearly 10 years in finance, credit and logistics (Loggi, Stone, PagBank), where I started using Python and SQL in 2018 to automate data routines. I work on the parts of the product that move money and data: recurring billing, payment integrations, async processing and database performance. I take features from design to production: data modeling, REST and GraphQL APIs, React UI, automated tests, CI/CD and gradual rollout.
 
 ```yaml
 name:        Murillo Sezerino
 role:        Full Stack Software Engineer
-current:     Software Engineer @ Agristato (SaaS · billing, payments, customer portal)
-stack:       Python · Django · GraphQL · Celery · PostgreSQL · MySQL · React · TypeScript
-payments:    Stripe · Square · idempotency · reconciliation
+current:     Software Engineer Full Stack @ Agristato (SaaS · financial systems, payments, data processing)
+stack:       Python · Django · GraphQL · Celery · MariaDB · MySQL · PostgreSQL · React · TypeScript
+payments:    Stripe · Square · idempotency · failure handling
 also:        Node.js · NestJS · Fastify · Next.js · Angular · Redis · Docker · Git · CI/CD
 background:  10 years in finance, credit and logistics (Loggi, Stone, PagBank)
 education:   BSc Computer Science (UNICSUL, in progress) · Executive MBA, Business Analytics (FGV)
@@ -43,14 +43,14 @@ languages:   Portuguese · English · Spanish
 ```
 
 > **What I've shipped at work:**
-> - **Planning:** turn business requirements into technical plans (scope, risks, data impact, test plan) and split large deliveries into small, shippable increments.
-> - **Architecture and data modeling:** built the foundation of an automatic billing module from scratch, with a relational PostgreSQL model, GraphQL APIs, record-level authorization and a React/TypeScript UI.
-> - **Payment integrations and reliability:** eliminated double charges with idempotency in API integrations (explicit timeouts, missing responses treated as unknown state, the same payment key on retry).
-> - **Financial integrity:** kept amounts identical to the cent across Stripe and Square and fixed reconciliation of payment files against funds received.
-> - **Performance:** cut dashboard queries from 30 s (timeout) to 0.03 s through SQL query analysis and PostgreSQL tuning.
-> - **Async processing:** made Celery queues reliable by fixing tasks that created duplicate records, hung on long runs or failed silently.
-> - **Quality:** ship every change with unit and integration tests (pytest, Vitest), through pull requests with code review and a CI pipeline.
-> - **Delivery and support:** roll out features gradually behind feature flags, monitor behavior in production and fix issues in the live system, evolving existing code incrementally.
+> - **Back end and APIs:** design and build GraphQL and REST services and APIs in Python/Django, with complex business rules, validation and access control.
+> - **Architecture and data modeling:** turn business requirements into technical solutions, such as an automatic billing module where I built a large part of the back end.
+> - **Payments and financial systems:** build secure integrations with payment processors, with idempotency, failure handling, duplicate-charge prevention and consistent amounts.
+> - **Async processing:** build scheduled jobs and Celery queues for high volumes, with automatic retries and failure recovery.
+> - **Performance and databases:** optimize SQL queries, indexes and models in MariaDB/MySQL, with a reduction from 8.4 s to 1.3 s in tests with 12 million records.
+> - **Front end:** build React and TypeScript interfaces on top of GraphQL APIs and evolve legacy AngularJS screens.
+> - **Security and auditing:** implement record-level authorization, protection of sensitive data and change history.
+> - **Quality and delivery:** work with automated tests, code review, CI/CD, feature flags and production troubleshooting.
 
 ---
 
@@ -93,7 +93,7 @@ languages:   Portuguese · English · Spanish
 | Project | What it is | Stack |
 |---|---|---|
 | **[Kanagawa BJJ](https://kanagawabjj.com.br)** | Management system for a jiu-jitsu academy, in production: enrollment, monthly payments by PIX and card, check-in and belt progression. | TypeScript · NestJS · Next.js · PostgreSQL |
-| **Radar de Nichos** <br><sub>🔒 private · MVP · demo on request</sub> | Marketplace analytics platform: a Go collector, Python data jobs with scheduling and Redis, a Node.js/TypeScript API with authentication and 48 automated tests, and a React dashboard. | Go · Python · TypeScript · PostgreSQL · React |
+| **Marketplace Pulse** <br><sub>🔒 private · MVP · demo on request</sub> | Marketplace analytics platform: a Go collector, Python data jobs with scheduling and Redis, a Node.js/TypeScript API with authentication and 48 automated tests, and a React dashboard. | Go · Python · TypeScript · PostgreSQL · React |
 | **[Bianca Kato](https://biancakato.com)** | Website and lead system for a tattoo artist, in Portuguese and English: quote and mentoring requests saved to a database, ranked by budget, with automatic emails. | Next.js · TypeScript · PostgreSQL |
 | **[Nautacor](https://www.nautacor.com.br)** | Live website for an insurance broker that captures leads: visitors pick a policy, leave their contact and receive compared quotes. | Next.js · TypeScript · Supabase |
 | **[Lady Laura Atelier](https://www.ladylauraatelier.com.br)** | Patisserie website with a product catalog and a content panel the client edits on her own. | Next.js · TypeScript · Sanity |
